@@ -27,5 +27,5 @@ jobs:
         run: npm run build
 
       - name: Build Docker image
-        run: docker builf -t pratikdubeyweb .
+        run: docker build -t pratikdubeyweb .
           
